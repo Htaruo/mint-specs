@@ -1,5 +1,9 @@
 # Business Logic v1.1
 
+> Development of a Web- and Android-Based Rent and Utility Billing Management System using React and Flutter for Boarding Houses
+
+* Allowed Platforms: Web, Android
+
 > This document defines the MVP baseline for BankPay's `mint` product.
 
 ## Product Positioning
@@ -28,14 +32,13 @@ tenants see exactly what they owe, and caretakers verify payments without spread
 
 ## Project Details
 
-| Field | Proposed value |
-| --- | --- |
-| Company / team | BankPay |
-| Product name | mint |
-| Short code | MT |
-| Platforms | React web dashboard and Flutter Android app |
-| MVP scope | One property per owner account; monthly billing; rent plus electricity and water; manual payment verification |
-| Explicit non-goals | Online payment processing, accounting/tax filing, maintenance tickets, lease generation, multi-currency support, and advanced forecasting |
+* Company/Startup/Team Name: `BankPay`
+* Project Code Name: `mint`
+* Project Short Code: `MT`
+* Short Description: `A rent-and-utilities ledger for boarding houses that helps owners bill accurately, tenants see what they owe, and caretakers verify payments.`
+* Long Description: `mint (MT) by BankPay is a React web dashboard and Flutter Android app for boarding house owners, caretakers, and tenants. It supports property and room setup, monthly rent and utility billing, manual meter readings, itemized bill publication, payment-proof review, and current-month reconciliation.`
+* MVP Scope: One property per owner account; monthly billing; rent plus electricity and water; manual payment verification.
+* Explicit Non-goals: Online payment processing, accounting/tax filing, maintenance tickets, lease generation, multi-currency support, and advanced forecasting.
 
 ## User Levels
 
