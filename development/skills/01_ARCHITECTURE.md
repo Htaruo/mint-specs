@@ -7,7 +7,7 @@
 ## Current verified model
 
 The workspace has three empty Git repositories: `mint-api`, `mint-web`, and `mint-specs`.
-`mint-specs/business-logic-v1.0.md` describes an unspecified web or Android product with Google
+`mint-specs/analysis/business-logic-v1.0.md` describes an unspecified web or Android product with Google
 Sign-In, but it does not identify a product, stack, routes, data model, or deployed components.
 
 ## Boundaries

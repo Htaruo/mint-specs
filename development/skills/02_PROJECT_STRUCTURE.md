@@ -11,10 +11,25 @@ mint-ecosystem/
   mint-api/       empty repository
   mint-web/       empty repository
   mint-specs/
-    business-logic-v1.0.md
-    git-guidelines.md
-    sense-making.md
-    skills/
+    AGENTS.md
+    planning/
+      sense-making.md
+      sense-making.csv
+    analysis/
+      business-logic-v1.0.md
+      business-logic-v1.1.md
+    design/
+      db-design-choices.md
+      db-schema/
+    development/
+      git-guidelines.md
+      skills/
+    deployment/
+      .gitkeep
+    testing/
+      .gitkeep
+    maintenance/
+      .gitkeep
 ```
 
 Put backend code in `mint-api`, web code in `mint-web`, and shared requirements and handoff

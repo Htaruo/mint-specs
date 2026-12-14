@@ -2,7 +2,7 @@
 
 **Purpose:** Record conventions that keep code readable and failures visible.
 
-**Confidence note:** verified against `mint-specs/git-guidelines.md` and the workspace contents on 2026-11-23. The code wins (see 16).
+**Confidence note:** verified against `mint-specs/development/git-guidelines.md` and the workspace contents on 2026-11-23. The code wins (see 16).
 
 ## Verified guidance
 

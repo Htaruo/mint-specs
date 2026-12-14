@@ -7,7 +7,7 @@
 No response envelope or route inventory can be verified. Before adding an endpoint, define its
 authentication and authorization requirements, input validator, response shape, error codes,
 versioning policy, and focused tests. Google Sign-In is a requirement in
-`business-logic-v1.0.md`; the token validation boundary remains unspecified.
+`../../analysis/business-logic-v1.0.md`; the token validation boundary remains unspecified.
 
 Miss → accepting client-supplied identity or location data without server-side validation can
 break authorization and privacy guarantees.

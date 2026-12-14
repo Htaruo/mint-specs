@@ -11,7 +11,7 @@
 3. Make the smallest change in the owning repository.
 4. Run the repository's documented formatter, linter, build, and tests; none are defined yet.
 5. Inspect `git diff` and `git status`.
-6. Use the required imperative commit format from `git-guidelines.md` if committing.
+6. Use the required imperative commit format from `../git-guidelines.md` if committing.
 
 For requirements changes, update the relevant skill document and `00_INDEX.md` confidence date.
 For unverified knowledge, add it to `INBOX.md`. Add what surprised you to `INBOX.md`.

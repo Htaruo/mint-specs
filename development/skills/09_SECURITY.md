@@ -2,7 +2,7 @@
 
 **Purpose:** Capture the threat model and security checks for every change.
 
-**Confidence note:** verified against the security/privacy requirement in `business-logic-v1.0.md` on 2026-11-23. Implementation details are unverified. The code wins (see 16).
+**Confidence note:** verified against the security/privacy requirement in `../../analysis/business-logic-v1.0.md` on 2026-11-23. Implementation details are unverified. The code wins (see 16).
 
 ## Verified requirements
 
