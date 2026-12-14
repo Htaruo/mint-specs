@@ -1,28 +1,46 @@
-You are a research assistant doing environmental scanning (sense making) for this study.
+# Sense Making
 
-Read the latest business-logic file.
+TITLE: Development of a Web- and Android-Based Rent and Utilities Ledger using React and Flutter for Boarding Houses
+TEAM: BankPay
+PERIOD: 2627S1 (2026-08-10 to 2026-12-21)
 
-SOURCES
-- Verify each cited work against the publisher's page or a database and correct authors, year, title, venue, volume, issue, pages and DOI/URL. Find missing reference entries. Use "n.d." if no date exists. Drop any finding whose source you cannot verify.
-- Search the internet for credible, citable sources (peer-reviewed journals, government or intergovernmental reports, books) on the study's focal issue until every factor has at least 3.
-- Never invent a source or finding. Never pad with weak sources to meet the minimum.
+## Key Findings
 
-FACTORS (use exactly one per key finding, spelled exactly as listed): Social, Technological, Economic, Environmental, Political, Legal, Ethical
-
-CRITERIA (whole number 1 to 5, scored independently, no total):
-- Impact: Could the key finding highly disrupt or reshape the proposed solution?
-- Relevance: How likely is the key finding directly tied to the proposed solution?
-- Uncertainty: Is there a high negative confidence on the direction of the key finding?
-- Urgency: Does delayed response poses significant risks?
-
-RULES
-1. Give at least 2 key findings for each of the 7 factors (14 or more in total). A factor may have more.
-2. Key Finding: a concise paraphrase of what the source says, one sentence of at most 256 characters, in your own words. No quotes, no opinion, no study plans or methods.
-3. APA Reference: the full APA 7th edition reference-list entry for the source of that finding, at most 256 characters.
-4. Wrap Key Finding and APA Reference in double quotes, and double any quote inside them ("").
-5. Output only the CSV in a single code block, header first. Nothing before or after it.
-
-OUTPUT (CSV)
-Factor,Key Finding,APA Reference,Impact,Relevance,Uncertainty,Urgency
-
-Save file in `*-specs/planning/sense-making.csv`
+```csv
+Factor,Key Finding,APA Reference,Relevance,Impact,Uncertainty,Urgency
+Social,"Perceived usefulness and ease of use are validated determinants of information-technology acceptance.","Davis, F. D. (1989). Perceived usefulness, perceived ease of use, and user acceptance of information technology. MIS Quarterly, 13(3), 319-340. https://doi.org/10.2307/249008",5,4,3,4
+Social,"Performance expectancy, effort expectancy, social influence, and facilitating conditions contribute to technology-use intention and behavior.","Venkatesh, V., Morris, M. G., Davis, G. B., & Davis, F. D. (2003). User acceptance of information technology: Toward a unified view. MIS Quarterly, 27(3), 425-478. https://doi.org/10.2307/30036540",5,4,3,4
+Social,"Attitudes, perceived social norms, and perceived behavioral control shape people's intentions to act.","Ajzen, I. (1991). The theory of planned behavior. Organizational Behavior and Human Decision Processes, 50(2), 179-211. https://doi.org/10.1016/0749-5978(91)90020-T",4,4,3,3
+Social,"The Global Findex 2025 reports gaps in women's access to and use of digital and financial services.","World Bank. (2025). The Global Findex Database 2025. https://www.worldbank.org/en/publication/globalfindex/report",4,4,3,4
+Social,"The Global Findex 2025 identifies poorer adults as a group with gaps in access to and use of digital and financial services.","World Bank. (2025). The Global Findex Database 2025. https://www.worldbank.org/en/publication/globalfindex/report",5,4,3,4
+Technological,"NIST SP 800-63B-4 defines authentication assurance levels, with AAL2 requiring two distinct authentication factors.","National Institute of Standards and Technology. (2025). Digital identity guidelines: Authentication and authenticator management (NIST SP 800-63B-4). https://csrc.nist.gov/pubs/sp/800/63/b/4/final",5,5,2,5
+Technological,"OWASP ASVS provides testable security requirements for modern web applications and services, including access control.","OWASP Foundation. (2025). Application security verification standard (Version 5.0.0). https://owasp.org/www-project-application-security-verification-standard/",5,5,2,5
+Technological,"NIST SP 800-63A-4 defines identity-proofing and enrollment requirements across three identity assurance levels.","National Institute of Standards and Technology. (2025). Digital identity guidelines: Identity proofing and enrollment (NIST SP 800-63A-4). https://csrc.nist.gov/pubs/sp/800/63/a/4/final",4,4,2,4
+Technological,"Integrating secure development practices throughout the software lifecycle can reduce vulnerabilities in released software.","Souppaya, M., Scarfone, K., & Dodson, D. (2022). Secure software development framework (SSDF) version 1.1 (NIST SP 800-218). https://doi.org/10.6028/NIST.SP.800-218",5,5,3,5
+Technological,"Secure upload handling validates file types and limits size, uses generated names, and restricts uploads to authorized users.","OWASP Foundation. (n.d.). File upload cheat sheet. https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html",5,5,2,5
+Economic,"Mobile money access increased long-run consumption and reduced extreme poverty among households in Kenya.","Suri, T., & Jack, W. (2016). The long-run poverty and gender impacts of mobile money. Science, 354(6317), 1288-1292. https://doi.org/10.1126/science.aah5309",4,4,3,3
+Economic,"Digital payments and broader financial inclusion can support household resilience during economic shocks.","Demirgüç-Kunt, A., Klapper, L., Singer, D., & Ansar, S. (2022). The Global Findex Database 2021: Financial inclusion, digital payments, and resilience in the age of COVID-19. World Bank. https://doi.org/10.1596/978-1-4648-1897-4",5,4,3,4
+Economic,"Mobile-money access helped households maintain consumption during shocks by increasing remittances and the diversity of senders.","Jack, W., & Suri, T. (2014). Risk sharing and transactions costs: Evidence from Kenya's mobile money revolution. American Economic Review, 104(1), 183-223. https://doi.org/10.1257/aer.104.1.183",4,4,3,3
+Economic,"Mobile phones reduce communication costs and can improve market efficiency and consumer and producer welfare.","Aker, J. C., & Mbiti, I. M. (2010). Mobile phones and economic development in Africa. Journal of Economic Perspectives, 24(3), 207-232. https://doi.org/10.1257/jep.24.3.207",4,3,3,3
+Economic,"Poorer Philippine households are expected to bear greater economic and human costs from climate change without adaptation.","World Bank Group. (2022). Philippines country climate and development report. World Bank. https://doi.org/10.1596/38280",4,4,3,4
+Environmental,"Frequent information about residential electricity use increased households' responsiveness to temporary price changes and sustained conservation.","Jessoe, K., & Rapson, D. (2014). Knowledge is (less) power: Experimental evidence from residential energy use. American Economic Review, 104(4), 1417-1438. https://doi.org/10.1257/aer.104.4.1417",4,4,3,3
+Environmental,"Home-energy reports using social comparisons produced measurable household energy conservation in utility trials.","Allcott, H. (2011). Social norms and energy conservation. Journal of Public Economics, 95(9-10), 1082-1095. https://doi.org/10.1016/j.jpubeco.2011.03.003",4,4,3,3
+Environmental,"Non-price messages and social comparisons changed residential water use in a large field experiment.","Ferraro, P. J., & Price, M. K. (2013). Using nonpecuniary strategies to influence behavior: Evidence from a large-scale field experiment. Review of Economics and Statistics, 95(1), 64-73. https://doi.org/10.1162/REST_a_00344",4,4,3,3
+Environmental,"The IPCC assesses climate risks across Asia, including impacts on human settlements and infrastructure.","Intergovernmental Panel on Climate Change. (2023). Climate change 2022: Impacts, adaptation and vulnerability. Cambridge University Press. https://doi.org/10.1017/9781009325844",4,4,3,4
+Environmental,"Climate shocks and slow-onset trends threaten Philippine infrastructure and economic activity, while adaptation can reduce losses.","World Bank Group. (2022). Philippines country climate and development report. World Bank. https://doi.org/10.1596/38280",4,4,3,4
+Political,"The Urban Development and Housing Act sets a state objective to provide affordable housing and basic services to underprivileged urban residents.","Republic of the Philippines. (1992). Republic Act No. 7279: Urban Development and Housing Act of 1992. https://lawphil.net/statutes/repacts/ra1992/ra_7279_1992.html",4,4,2,3
+Political,"The Philippine DRRM Act assigns national and local institutions roles in disaster-risk planning and community resilience.","Republic of the Philippines. (2010). Republic Act No. 10121: Philippine Disaster Risk Reduction and Management Act of 2010. https://lawphil.net/statutes/repacts/ra2010/ra_10121_2010.html",4,4,2,3
+Political,"The Local Government Code gives local governments autonomy and responsibility in implementing local policies and programs.","Republic of the Philippines. (1991). Republic Act No. 7160: Local Government Code of 1991. https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html",4,4,2,3
+Political,"Executive Order No. 170 directs government agencies to adopt digital payments for disbursements and collections.","Republic of the Philippines. (2022). Executive Order No. 170: Adoption of digital payments for government disbursements and collections. https://lawphil.net/executive/execord/eo2022/eo_170_2022.html",4,4,2,3
+Political,"The National Payment Systems Act assigns the Bangko Sentral a role in promoting safe, secure, efficient, and reliable payment systems.","Republic of the Philippines. (2018). Republic Act No. 11127: National Payment Systems Act. https://lawphil.net/statutes/repacts/ra2018/ra_11127_2018.html",5,4,2,4
+Legal,"The Data Privacy Act regulates lawful processing, data-subject rights, and security duties for personal information.","Republic of the Philippines. (2012). Republic Act No. 10173: Data Privacy Act of 2012. https://privacy.gov.ph/data-privacy-act/",5,5,2,5
+Legal,"The Data Privacy Act's implementing rules require specified purposes, proportional processing, retention limits, and security measures.","National Privacy Commission. (2016). Implementing rules and regulations of the Data Privacy Act of 2012. https://privacy.gov.ph/implementing-rules-regulations-data-privacy-act-2012/",5,5,2,5
+Legal,"The Electronic Commerce Act recognizes electronic documents and transactions for commercial and non-commercial activities.","Republic of the Philippines. (2000). Republic Act No. 8792: Electronic Commerce Act of 2000. https://lawphil.net/statutes/repacts/ra2000/ra_8792_2000.html",4,4,2,3
+Legal,"The Financial Products and Services Consumer Protection Act includes payment services and recognizes consumer rights to transparency, data protection, and redress.","Republic of the Philippines. (2022). Republic Act No. 11765: Financial Products and Services Consumer Protection Act. https://lawphil.net/statutes/repacts/ra2022/ra_11765_2022.html",4,4,2,4
+Legal,"The Internet Transactions Act sets consumer-protection and privacy objectives for covered Philippine online transactions.","Republic of the Philippines. (2023). Republic Act No. 11967: Internet Transactions Act of 2023. https://lawphil.net/statutes/repacts/ra2023/ra_11967_2023.html",4,4,2,4
+Ethical,"OECD privacy guidance sets principles for limiting personal-data collection, specifying purposes, and protecting individuals.","Organisation for Economic Co-operation and Development. (2002). OECD guidelines on the protection of privacy and transborder flows of personal data. https://doi.org/10.1787/9789264196391-en",5,5,2,4
+Ethical,"NIST's voluntary Privacy Framework helps organizations identify and manage privacy risks through a risk- and outcome-based approach.","National Institute of Standards and Technology. (2020). NIST Privacy Framework: A tool for improving privacy through enterprise risk management (Version 1.0). https://doi.org/10.6028/NIST.CSWP.10",5,5,2,4
+Ethical,"The Data Privacy Act frames privacy as a fundamental human right while recognizing information flow's role in innovation.","Republic of the Philippines. (2012). Republic Act No. 10173: Data Privacy Act of 2012. https://privacy.gov.ph/data-privacy-act/",5,5,2,5
+Ethical,"The ACM Code calls on computing professionals to promote human well-being and minimize threats to safety and privacy, with attention to less-advantaged groups.","Association for Computing Machinery. (2018). ACM Code of Ethics and Professional Conduct. https://www.acm.org/code-of-ethics",5,4,2,4
+Ethical,"OECD responsible-business guidance calls on enterprises to conduct due diligence and address adverse impacts.","Organisation for Economic Co-operation and Development. (2023). OECD guidelines for multinational enterprises on responsible business conduct. https://doi.org/10.1787/81f92357-en",4,4,2,4
+```
